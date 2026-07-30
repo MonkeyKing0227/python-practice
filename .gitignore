@@ -1,0 +1,39 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor and tool state
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local temporary and generated files
+tempCodeRunnerFile.py
+tmp/
+*.log
+*.zip
+_report_work/
+.codex-remote-attachments/
+.agents/
+**/docs/superpowers/
+
+# Course reports are kept outside the code repository
+*.doc
+*.docx
+*.pdf
+
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
